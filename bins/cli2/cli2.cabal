@@ -18,6 +18,8 @@ common common
     OverloadedLabels
     -- read fields with a dot (`player.rect.x`)
     OverloadedRecordDot
+    -- just a handy thing
+    OverloadedStrings
 
   ghc-options:
     -Wall
