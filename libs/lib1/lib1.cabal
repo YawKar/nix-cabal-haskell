@@ -34,6 +34,7 @@ common common
     -Wprepositive-qualified-module
     -fhide-source-paths
     -freverse-errors
+    -haddock
 
   build-depends:    base >=4.20 && <5
 
