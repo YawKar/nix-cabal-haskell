@@ -2,7 +2,7 @@
 module Lib1 (greet, Person (Person), withName) where
 
 import GHC.Generics qualified (Generic)
-import Optics.Core ((&), (.~))
+import Optics.Core ((.~))
 
 -- | Build a greeting for the given name.
 --

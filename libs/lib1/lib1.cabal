@@ -36,7 +36,14 @@ common common
     -freverse-errors
     -haddock
 
-  build-depends:    base >=4.20 && <5
+  build-depends:
+    , base >=4.20 && <5
+    , relude ^>=1.2.2.2
+
+  mixins:
+    , base hiding (Prelude)
+    , relude (Relude as Prelude)
+    , relude
 
 library
   import:          common
